@@ -46,7 +46,7 @@ export const uploadPhoto = async (req, res) => {
     const newPhoto = new Photo({
       title,
       description,
-      image: `http://localhost:${process.env.PORT || 5001}/uploads/${req.file.filename}`
+      image: `http://localhost:${process.env.PORT || 3001}/uploads/${req.file.filename}`
     });
 
     const saved = await newPhoto.save();

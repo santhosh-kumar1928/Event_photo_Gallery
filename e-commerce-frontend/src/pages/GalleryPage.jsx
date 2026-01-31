@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
-const BACKEND_BASE_URL = "http://localhost:3001/api";
+const BACKEND_BASE_URL = "http://localhost:5001/api";
 
 export default function GalleryPage() {
   const [events, setEvents] = useState([]);

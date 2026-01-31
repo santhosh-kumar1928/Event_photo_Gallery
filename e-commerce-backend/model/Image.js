@@ -18,4 +18,4 @@ const photoSchema = mongoose.Schema({
     createdAt: {type: Date, default: Date.now}
 });
 
-export default mongoose.model("Photo", photoSchema);
+export default mongoose.model("Event", photoSchema);
